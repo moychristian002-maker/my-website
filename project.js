@@ -46,7 +46,17 @@ const details = document.getElementById("details");
   const dt = document.createElement("dt");
   const dd = document.createElement("dd");
   dt.textContent = term;
-  dd.textContent = value;
+  // A web address becomes a link (e.g. "try it" for a live web project).
+  if (/^https?:\/\//.test(value)) {
+    const a = document.createElement("a");
+    a.href = value;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = value.replace(/^https?:\/\//, "").replace(/\/$/, "") + " ↗";
+    dd.appendChild(a);
+  } else {
+    dd.textContent = value;
+  }
   details.append(dt, dd);
 });
 if (p.details) details.hidden = false;

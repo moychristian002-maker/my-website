@@ -92,7 +92,8 @@ const projects = [
       ["made with", "Adobe Illustrator, a laser cutter, wood and tacky glue"],
       ["try it", "https://moychristian002-maker.github.io/kept/"],
     ],
-    images: ["shadowbox.jpg"],
+    images: ["cover-tall.jpg"],
+    pageCover: "video-cover.jpg", // the full video cover graphic on the project page; the 3:4 version is for the homepage
     // Words from Christian's final project proposal (Kept — Final Project Proposal.pdf).
     sections: [
       ["the problem space", [], "Why gift giving is harder than it looks:\n\nGivers guess wrong. Recipients tend to appreciate gifts they asked for more than givers expect. Givers assume a surprise feels more thoughtful (Gino & Flynn, 2011).\n\nGivers shop for the moment. Givers focus on the reaction when the gift is opened. Recipients care more about owning and using it afterward (Galak, Givi & Williams, 2016).\n\nHandmade means more. People see handmade gifts as carrying more love. But making one takes time and skill most givers don't have (Fuchs, Schreier & van Osselaer, 2015).\n\nThe problem I chose: how might I make gifts that stay meaningful for years, without each one taking weeks of time and skill?"],
@@ -102,8 +103,7 @@ const projects = [
       ["notebook wireframes", ["notebook-4454.jpg", "notebook-4455.jpg", "notebook-4456.jpg", "notebook-4457.jpg", "notebook-4458.jpg", "notebook-4459.jpg"]],
       ["digital wireframes", ["wireframe-1.jpg", "wireframe-2.jpg", "wireframe-3.jpg", "wireframe-4.jpg", "wireframe-5.jpg", "wireframe-6.jpg", "wireframe-7.jpg"]],
       ["the tool", ["app-1.jpg", "app-2.jpg", "app-3.jpg", "app-4.jpg", "app-5.jpg", "app-6.jpg"], "The working tool, live on GitHub Pages, follows the giver through four steps: collect the places, build a scene for each one, fit them to the friend's style, and make the files for the laser cutter."],
-      ["making the gift", ["illustrator.jpg", "laser-cutting.mp4", "pieces.jpg", "assembling.jpg"]],
-      ["the gift", ["shadowbox.jpg"], "A layered shadowbox for a friend, cut from the files Kept made: a park, a library, a basketball court and a café, stacked inside a laser-cut box.", "side"],
+      ["the gift", ["the-gift.jpg"], "A layered shadowbox for a friend, cut from the files Kept made: a park, a library, a basketball court and a café, stacked inside a laser-cut box.", "side"],
       ["the video", ["kept-video.mp4"]],
     ],
     labels: {
@@ -126,10 +126,6 @@ const projects = [
       "sketch-2.jpg": "fitting the scene to the friend: colors, layer order, frame",
       "feature-notes.jpg": "planning the features, step by step",
       "inspiration.jpg": "inspiration image (not my work)",
-      "illustrator.jpg": "the cut files in Illustrator",
-      "laser-cutting.mp4": "laser cutting the layers",
-      "pieces.jpg": "cut pieces",
-      "assembling.jpg": "gluing the box together",
       "kept-video.mp4": "my final video: the tool and the finished gift (opens with sound)",
     },
     crop: {
@@ -156,7 +152,7 @@ const projects = [
       "app-4.jpg": "whole",
       "app-5.jpg": "whole",
       "app-6.jpg": "whole",
-      "shadowbox.jpg": "whole",
+      "the-gift.jpg": "whole",
       "kept-video.mp4": "whole",
     },
     play: { "kept-video.mp4": "click" },
@@ -444,6 +440,29 @@ const projects = [
     crop: {
       "poster-draft.jpg": "whole",
       "poster-final.jpg": "whole",
+    },
+  },
+  {
+    title: "Fanatics Design Challenge",
+    tag: "Topps Chrome UCC · Power Players Trading Card",
+    category: "Graphic & Interaction",
+    year: 2026,
+    folder: "fanatics-power-players",
+    details: [
+      ["for", "the Fanatics / Topps design intern task (Summer 2027)"],
+      ["brief", "02 Power Players"],
+      ["player", "Lamine Yamal, FC Barcelona"],
+      ["size", "2.5 × 3.5 in card front, CMYK"],
+      ["tools", "Adobe Photoshop and Illustrator"],
+    ],
+    images: ["final-card.jpg"],
+    sections: [
+      ["the brief", [], "Topps Chrome UEFA Club Competitions is a premium football trading card product. The task: pick one of four briefs and design the front of a trading card for it, including the player name, the UCC Starball and the Topps logo.\n\nI chose 02 Power Players: create an abstract, colourful design inspired by Topps 2000s Baseball Power Players. The design should be energetic."],
+      ["iterations", ["iteration-4573.jpg", "iteration-4574.jpg", "iteration-4575.jpg", "iteration-4578.jpg", "iteration-4579.jpg", "iteration-4580.jpg", "iteration-4581.jpg", "iteration-4582.jpg"], "Working in Photoshop, from the first color tests to the near-final card."],
+      ["the final card", ["final-card.jpg"]],
+    ],
+    crop: {
+      "final-card.jpg": "whole",
     },
   },
   {
@@ -746,10 +765,13 @@ const colorWorlds = {
   "kept": ["#f4efe8", "#a8432f"],
   "wikibook-knicks": ["#ece4d8", "#b4451a"],
   "detangling-design": ["#f3f2ee", "#2f3fe0"],
+  "fanatics-power-players": ["#232a6e", "#f4b93c"],
 };
 
 // Short write-up shown on each project's page. Separate paragraphs with a blank line ("\n\n").
 const descriptions = {
+  "fanatics-power-players":
+    "A trading card front for Topps Chrome UEFA Club Competitions, made for the Fanatics design challenge. Out of four briefs, I chose Power Players: an abstract, colorful, energetic design inspired by Topps' 2000s baseball Power Players cards, featuring Lamine Yamal of FC Barcelona.\n\nThe background is built from streaks of Barcelona's blue, red and gold, stretched diagonally behind him so the whole card moves with the play. POWER PLAYERS runs in big outlined letters along the same angle, and his name is set in chrome, a nod to the Topps Chrome finish.",
   "kept":
     "Kept is a web tool, built in p5.js, that helps someone turn their memories of a friendship into a handmade gift that fits the person receiving it. The giver picks the places they share, like the park they walk to or the court where they play, and builds a simple scene for each one. They describe their friend's style, and Kept builds a landscape around those scenes and exports one file per layer for a laser cutter, or even just stencils for whatever material you want to use.\n\nThe layers stack into a shadowbox, a small landscape of the friendship. I already make gifts for the people I care about: hand-painted jean jackets, embroidered shirts, custom basketballs. This project asks how code can support that kind of making, not replace it.\n\nMost \"custom\" gifts personalize only the surface: a name or photo dropped into a template, so every result looks the same. AI image tools can make something that looks personal, but the model decides what the person means. Kept takes the opposite approach. The giver does all the interpreting: choosing the memories, building each scene, and describing their friend's taste. The code handles the craft.",
   "wikibook-knicks":

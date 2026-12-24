@@ -94,7 +94,19 @@ groups.forEach(([label, files, text, style]) => {
     body.className = style && !side ? `section-text ${style}` : "section-text";
     text.split("\n\n").forEach((para) => {
       const el = document.createElement("p");
-      el.textContent = para;
+      // Web addresses in section text become links (shown without "https://").
+      para.split(/(https?:\/\/[^\s]+[^\s.,;:!?)])/).forEach((part, k) => {
+        if (k % 2) {
+          const a = document.createElement("a");
+          a.href = part;
+          a.target = "_blank";
+          a.rel = "noopener";
+          a.textContent = part.replace(/^https?:\/\//, "").replace(/\/$/, "") + " ↗";
+          el.appendChild(a);
+        } else if (part) {
+          el.appendChild(document.createTextNode(part));
+        }
+      });
       body.appendChild(el);
     });
     textHost.appendChild(body);

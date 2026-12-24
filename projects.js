@@ -102,7 +102,7 @@ const projects = [
       ["sketches", ["sketch-1.jpg", "sketch-2.jpg", "feature-notes.jpg"], "", "line"],
       ["notebook wireframes", ["notebook-4454.jpg", "notebook-4455.jpg", "notebook-4456.jpg", "notebook-4457.jpg", "notebook-4458.jpg", "notebook-4459.jpg"]],
       ["digital wireframes", ["wireframe-1.jpg", "wireframe-2.jpg", "wireframe-3.jpg", "wireframe-4.jpg", "wireframe-5.jpg", "wireframe-6.jpg", "wireframe-7.jpg"]],
-      ["the tool", ["app-1.jpg", "app-2.jpg", "app-3.jpg", "app-4.jpg", "app-5.jpg", "app-6.jpg"], "The working tool, live on GitHub Pages, follows the giver through four steps: collect the places, build a scene for each one, fit them to the friend's style, and make the files for the laser cutter."],
+      ["the tool", ["app-1.jpg", "app-2.jpg", "app-3.jpg", "app-4.jpg", "app-5.jpg", "app-6.jpg"], "The working tool, live on GitHub Pages, follows the giver through four steps: collect the places, build a scene for each one, fit them to the friend's style, and make the files for the laser cutter.\n\nTry it yourself: https://moychristian002-maker.github.io/kept/\n\nNote: the AI feature that builds a scene from your photos may not be working right now, depending on when you visit, because its access expired on December 21, 2026."],
       ["the gift", ["the-gift.jpg"], "A layered shadowbox for a friend, cut from the files Kept made: a park, a library, a basketball court and a café, stacked inside a laser-cut box.", "side"],
       ["the video", ["kept-video.mp4"]],
     ],

@@ -139,15 +139,14 @@
   if (document.fonts) document.fonts.ready.then(() => { measure(); instantly(place); });
   addEventListener("resize", () => { measure(); instantly(place); });
   // Intro: the landing opens with Christian's "about" blurb on its own, so it's read before
-  // the work. The "(VIEW WORK →)" button fades it out and brings in the filmstrip. Skipped
-  // when coming back from a project and
-  // once seen this session; the nav's ABOUT link (#intro) brings it back.
+  // the work. The "(VIEW WORK →)" button fades it out and brings in the filmstrip. It shows
+  // every time the homepage opens (Christian, 2026-12-24), except when coming back from a
+  // project opened from the strip, so that photo can morph back; the nav's ABOUT link
+  // (#intro) brings it back.
   const hero = strip.closest(".hero");
   const host = strip.parentElement;
   const intro = document.getElementById("intro");
   let introOn = false;
-  let seen = false;
-  try { seen = sessionStorage.getItem("intro-seen") === "1"; } catch (e) {}
   const arrive = () => {
     if (reduceMotion) return;
     host.classList.remove("arriving");
@@ -164,7 +163,6 @@
     if (!introOn) return;
     introOn = false;
     hero.classList.remove("intro-on");
-    try { sessionStorage.setItem("intro-seen", "1"); } catch (e) {}
     if (location.hash === "#intro") history.replaceState(null, "", location.pathname + location.search);
     arrive();
     tint();
@@ -185,7 +183,7 @@
     // Color only while most of the landing is on screen; scrolling down to the work turns it off.
     new IntersectionObserver(([e]) => { heroInView = e.intersectionRatio >= 0.5; tint(); }, { threshold: [0, 0.5, 1] }).observe(hero);
   }
-  if (intro && (location.hash === "#intro" || (!returning && !seen))) showIntro();
+  if (intro && (location.hash === "#intro" || !returning)) showIntro();
   else if (!returning) arrive();
   // Arriving from a project page's ABOUT link (index.html#intro): start at the very top,
   // not wherever the browser scrolled to find #intro.

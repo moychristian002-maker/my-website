@@ -449,7 +449,7 @@ const projects = [
     year: 2026,
     folder: "fanatics-power-players",
     details: [
-      ["for", "the Fanatics / Topps design intern task (Summer 2027)"],
+      ["for", "the design challenge for the Fanatics / Topps Summer 2027 design internship"],
       ["brief", "02 Power Players"],
       ["player", "Lamine Yamal, FC Barcelona"],
       ["size", "2.5 × 3.5 in card front, CMYK"],
@@ -771,7 +771,7 @@ const colorWorlds = {
 // Short write-up shown on each project's page. Separate paragraphs with a blank line ("\n\n").
 const descriptions = {
   "fanatics-power-players":
-    "A trading card front for Topps Chrome UEFA Club Competitions, made for the Fanatics design challenge. Out of four briefs, I chose Power Players: an abstract, colorful, energetic design inspired by Topps' 2000s baseball Power Players cards, featuring Lamine Yamal of FC Barcelona.\n\nThe background is built from streaks of Barcelona's blue, red and gold, stretched diagonally behind him so the whole card moves with the play. POWER PLAYERS runs in big outlined letters along the same angle, and his name is set in chrome, a nod to the Topps Chrome finish.",
+    "A trading card front for Topps Chrome UEFA Club Competitions, made as the design challenge when I applied for the Fanatics design internship for Summer 2027. I didn't get the internship, but the challenge pushed me to design for a real product, a real audience and real print specs. Out of four briefs, I chose Power Players: an abstract, colorful, energetic design inspired by Topps' 2000s baseball Power Players cards, featuring Lamine Yamal of FC Barcelona.\n\nThe background is built from streaks of Barcelona's blue, red and gold, stretched diagonally behind him so the whole card moves with the play. POWER PLAYERS runs in big outlined letters along the same angle, and his name is set in chrome, a nod to the Topps Chrome finish.",
   "kept":
     "Kept is a web tool, built in p5.js, that helps someone turn their memories of a friendship into a handmade gift that fits the person receiving it. The giver picks the places they share, like the park they walk to or the court where they play, and builds a simple scene for each one. They describe their friend's style, and Kept builds a landscape around those scenes and exports one file per layer for a laser cutter, or even just stencils for whatever material you want to use.\n\nThe layers stack into a shadowbox, a small landscape of the friendship. I already make gifts for the people I care about: hand-painted jean jackets, embroidered shirts, custom basketballs. This project asks how code can support that kind of making, not replace it.\n\nMost \"custom\" gifts personalize only the surface: a name or photo dropped into a template, so every result looks the same. AI image tools can make something that looks personal, but the model decides what the person means. Kept takes the opposite approach. The giver does all the interpreting: choosing the memories, building each scene, and describing their friend's taste. The code handles the craft.",
   "wikibook-knicks":
